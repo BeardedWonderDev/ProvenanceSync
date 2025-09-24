@@ -73,7 +73,7 @@ _Validated: This PRP provides comprehensive server implementation guidance match
 
 ```yaml
 # MUST READ - Include these in your context window
-- url: https://gin-gonic.com/docs/
+- url: https://gin-gonic.com/en/docs/
   why: Primary web framework - routing, middleware, JSON handling patterns
   critical: Use gin.Default() setup, middleware registration order, context handling
 
@@ -99,12 +99,12 @@ _Validated: This PRP provides comprehensive server implementation guidance match
   pattern: Error handling, configuration management, sync orchestration
   gotcha: Server responses must match Swift client's expected JSON structures
 
-- file: /PVLibrary/Sources/PVLibrary/Services/SelfHostedSync/Core/PVSyncError.swift
+- file: /Users/beardedwonder/Development/BeardedWonder/Provenance/ProvenanceApp/PVLibrary/Sources/PVLibrary/Services/SelfHostedSync/Core/PVSyncError.swift
   why: 65+ error types that server must return in compatible format
   pattern: Error code mapping, localized descriptions, structured error responses
   gotcha: Server HTTP status codes must align with Swift client error expectations
 
-- file: /PVLibrary/Sources/PVLibrary/Services/SelfHostedSync/Networking/PVSyncNetworkClient.swift
+- file: /Users/beardedwonder/Development/BeardedWonder/Provenance/ProvenanceApp/PVLibrary/Sources/PVLibrary/Services/SelfHostedSync/Networking/PVSyncNetworkClient.swift
   why: HTTP client patterns and expected response formats
   pattern: Request/response structures, authentication headers, timeout handling
   gotcha: All JSON responses must match Swift Codable model expectations
